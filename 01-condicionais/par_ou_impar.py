@@ -54,4 +54,3 @@ while True:
             break
 print(f"Você obteve {vitorias} vitoria(s)\n")
 print("\033[1;32mPROGRAMA FINALIZADO\033[m")
-
