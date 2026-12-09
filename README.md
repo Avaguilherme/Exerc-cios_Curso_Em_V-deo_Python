@@ -1,8 +1,8 @@
 # Python - Exercícios e Prática
 
 Repositório dedicado ao registro da minha evolução no aprendizado
-da linguagem Python, com exercícios desenvolvidos durante o curso
-de Python do Curso em Vídeo, ministrado por Gustavo Guanabara.
+da **linguagem Python**, com exercícios desenvolvidos durante o curso
+de Python do Curso em Vídeo, ministrado por **Gustavo Guanabara**.
 
 ## Objetivo
 
@@ -37,4 +37,4 @@ o avanço nos estudos.
 
 ## Autor
 
-Estudante de Análise e Desenvolvimento de Sistemas (ADS
+Estudante de Análise e Desenvolvimento de Sistemas (ADS)

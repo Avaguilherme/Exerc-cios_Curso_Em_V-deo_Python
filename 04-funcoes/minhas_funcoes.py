@@ -35,4 +35,3 @@ def validacao(txt, formato, conjunto=None):
                 continue
             break
         return x
-    
