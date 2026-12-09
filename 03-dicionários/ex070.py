@@ -2,9 +2,9 @@ jogador = {}
 temporada = []
 gols = []
 while True:
-    jogador['nome'] = str(input('Digite o nome do jogador: ')).strip()
+    jogador['nome'] = str(input('Digite o nome do jogador: ')).strip().upper()
     while not jogador['nome']:
-        jogador['nome'] = str(input('Digite o nome do jogador: ')).strip()
+        jogador['nome'] = str(input('Digite o nome do jogador: ')).strip().upper()
     while True:
         try:
             rodadas = int(input('Digite quantas rodadas o jogador jogou? '))
@@ -47,15 +47,15 @@ while True:
     else:
         break
 print(f'\n','-='*30)
-print(f'{"COD":^7} {"NOME":^10} {"GOLS":^15} {"TOTAL":^7}')
-print('-'*30)
+print(f'{"COD":^7}{"NOME":<15}{"GOLS":<20}{"TOTAL":^7}')
+print('-'*50)
 for i,jogador in enumerate(temporada):
-    print(f'{i:^7} {jogador['nome']:^10} {str(jogador['gols']):^15} {jogador['total']:^7}')
-print('\n', '-'*30,'\n')
+    print(f'{i:^7}{jogador['nome']:<15}{str(jogador['gols']):<20}{jogador['total']:^7}')
+print('-'*50)
 while True:
     while True:
         try:
-            busca = int(input('[Digite o código do jogador]\n'
+            busca = int(input('\n[Digite o código do jogador]\n'
                               '[Digite o código 999 para finalizar!]\n'
                               'A temporada de qual jogador você deseja consultar? '))
         except ValueError:
@@ -66,7 +66,8 @@ while True:
             continue
         break
     if busca == 999:
+        print(f'\n{"-="*30}\n{"FINALIZANDO...":^60}\n{"-="*30}')
         break
-    print(f'--LEVANTAMENTO DO JOGADOR {temporada[busca]["nome"]}')
+    print(f'\n--LEVANTAMENTO DO JOGADOR {temporada[busca]["nome"]}')
     for i,gols in enumerate(temporada[busca]["gols"]):
         print(f'    No jogo {i+1} fez {gols} gols.')
