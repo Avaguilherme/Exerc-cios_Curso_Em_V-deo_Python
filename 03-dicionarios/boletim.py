@@ -1,6 +1,10 @@
-import math
 boletim = { }
-boletim['nome'] = str(input('Digite o nome do aluno: ')).strip().upper()
+while True:
+    boletim['nome'] = str(input('Digite o nome do aluno: ')).strip().upper()
+    if not boletim['nome']:
+        print('\033[1;31mvalor inválido! Digite novamente.\033[m')
+        continue
+    break
 while True:
     try:
         boletim['media'] = float(input(f'Digite a média do {boletim['nome']}: '))

@@ -1,3 +1,6 @@
+# Dicionário com dados da temporada de jogadores com código, nome, gols e total de gols
+# com função de busca por código do jogador.
+
 jogador = {}
 temporada = []
 gols = []

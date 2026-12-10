@@ -17,13 +17,13 @@ while True:
         continue
     while True:
         try:
-            print(f'Digite 0 caso não possua CTPS.')
+            print('\n[Digite 0 caso não possua CTPS.]\n')
             usuario['CTPS'] = int(input('Digite o número da sua CTPS: '))
         except ValueError:
-            print(f'\n\033[1;31mDigite apenas números inteiros. Ex: 1234\033[m\n')
+            print(f'\n\033[1;31mDigite apenas números inteiros.\033[m\n')
             continue
         if usuario['CTPS'] < 0:
-            print(f'\n\033[1;31mDigite apenas números inteiros. Ex: 1234\033[m\n')
+            print(f'\n\033[1;31mDigite apenas números inteiros.\033[m\n')
             continue
         break
     break
@@ -59,5 +59,3 @@ if usuario['CTPS'] != 0:
 else:
     print('-='*30)
     print(f'{usuario['nome']} tem {usuario['idade']} anos e não possui CTPS.')
-
-

@@ -1,3 +1,5 @@
+# Criação e alimentação de matriz 3x3 através de listas e laços de repetição
+
 linhas = []
 for i in range(0,3):
     linhas.append([0,0,0])

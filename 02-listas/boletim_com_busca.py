@@ -1,11 +1,18 @@
-import math
+# Boletim escolar com dados código, nome e notas guardados em listas com adições contínuas
+# e função de busca através do código do aluno
+
 boletim = []
 alunos = []
 notas = []
 N_alunos = 0
 
 while True:
-    Nome = str(input(f'Digite o nome do {N_alunos+1}º aluno: ')).strip().upper()
+    while True:
+        Nome = str(input(f'Digite o nome do {N_alunos+1}º aluno: ')).strip().upper()
+        if not Nome:
+            print("\033[1;31mValor inválido! Digite novamente.\033[m")
+            continue
+        break
     while True:
         try:
             nota1 = float(input(f'Digite a primeira nota do {Nome}: '))
@@ -49,30 +56,29 @@ while True:
             break
     print('')
     print('='*30)
-    print('')
     if validacao == 'N':
         break
 
-print('Nº  NOME     MÉDIA')
+print(f'{'Nº':<5}{'NOME':<15}{'MÉDIA':^5}')
 print('-'*30)
 for aluno in boletim:
-    print(f'{aluno[0]}   {aluno[1]}     {aluno[2]}')
+    print(f'{aluno[0]:<5}{aluno[1]:<15}{aluno[2]:^5}')
 print('-'*30)
 while True:
     try:
-        print("[Digite o número do aluno]\n"
-              "\033[1;33m[Digite 999 para sair]\033[m")
+        print("\n[Digite o número do aluno]\n"
+              "\033[1;33m[Digite 999 para sair]\033[m\n")
         comando = int(input("Deseja visualizar a nota de qual aluno? "))
     except ValueError:
-        print('\033[1;31mValor invalido!.\033[m')
+        print('\n\033[1;31mValor invalido!.\033[m')
         continue
     if (comando < 0 or comando > (N_alunos-1)) and comando != 999:
-        print('\033[1;31mValor invalido! Digite apenas números dentro da chamada ou 999 para sair.\033[m')
+        print('\n\033[1;31mValor invalido! Digite apenas números dentro da chamada ou 999 para sair.\033[m')
         continue
     if comando in range(0,N_alunos):
         for alunos in boletim:
             if comando == alunos[0]:
-                print(f"As notas de {alunos[1]} foram: {alunos[3]}")
+                print(f"\nAs notas de {alunos[1]} foram: {alunos[3]}")
     if comando == 999:
         break
 print('')
